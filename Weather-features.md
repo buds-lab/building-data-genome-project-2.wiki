@@ -1,5 +1,5 @@
 <ul>
-<li><code>timestamp</code>: date and time in the format YYYY-MM-DD hh:mm:ss.</li>
+<li><code>timestamp</code>: date and time in the format YYYY-MM-DD hh:mm:ss. Local timezone.</li>
 <li><code>site_id</code>: animal-code-name for the site.</li>
 <li><code>apparentTemperature</code>: The apparent (or “feels like”) temperature in degrees Fahrenheit (ºF).</li>
 <li><code>cloudCover</code>: The percentage of sky occluded by clouds, between <code>0</code> and <code>1</code>, inclusive.</li>
