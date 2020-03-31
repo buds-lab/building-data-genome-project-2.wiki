@@ -1,6 +1,7 @@
 Welcome to the building-data-genome-project-2 wiki!
 
 * [[Unique building ID | Unique building ID]]
+* [[Mapping to Kaggle competition dataset | BDG-Kaggle mapping]]
 * Buildings metadata
 	- [[Data collection | Building data collection]] **
 	- [[Features | Metadata features]]
