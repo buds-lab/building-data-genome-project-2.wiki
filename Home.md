@@ -9,7 +9,7 @@ Welcome to the building-data-genome-project-2 wiki!
 * Weather data
 	- [[Data collection | Weather data collection]]
 	- [[Features | Weather features]]
-	- [[Description | Weather Description]] *
+	- [[Description | Weather Description]]
 * Meter readings
 	- [[Raw | Raw meters data]] *
 	- [[Processed | Processed meters data]] *
