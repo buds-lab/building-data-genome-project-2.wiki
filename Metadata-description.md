@@ -7,11 +7,8 @@ _Metadata_ dataset contains [30 features](https://github.com/buds-lab/building-d
 
 
 # Distribution plot <a name="distplot"></a>
-<figure>
-    <img src="https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/metadata_features.png"
-         alt="Elephant at sunset">
-    <figcaption><b>Figure 1:</b> Distribution plot of selected features.</figcaption>
-</figure>
+![metadata features](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/metadata_features.png)
+<b>Figure 1:</b> Distribution plot of selected features.
 
 # Buildings per site <a name="bdg_site"></a>
 **Table 1:** Number of buildings per site ID.
