@@ -5,7 +5,7 @@ Welcome to the building-data-genome-project-2 wiki!
 * Buildings metadata
 	- [[Data collection | Building data collection]] **
 	- [[Features | Metadata features]]
-	- [[Description | Metadata description]] *
+	- [[Description | Metadata description]]
 * Weather data
 	- [[Data collection | Weather data collection]]
 	- [[Features | Weather features]]
