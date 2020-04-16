@@ -1,1 +1,183 @@
-(observations from EDA here)
+_Metadata_ dataset contains [30 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Metadata-features) describing each building. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/01_EDA-metadata.ipynb).
+
+- [Distribution plot](#distplot)
+- [Buildings per site](#bdg_site)
+- [Levels of categorical features](#levels)
+- [Missing values](#missings)
+
+
+# Distribution plot <a name="distplot"></a>
+<figure>
+    <img src="https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/metadata_features.png"
+         alt="Elephant at sunset">
+    <figcaption><b>Figure 1:</b> Distribution plot of selected features.</figcaption>
+</figure>
+
+# Buildings per site <a name="bdg_site"></a>
+**Table 1:** Number of buildings per site ID.
+|  Site ID | Number of buildings |
+|:--------:|:-------------------:|
+|   Bear   |          92         |
+|  Bobcat  |          36         |
+|   Bull   |         124         |
+| Cockatoo |         124         |
+|   Crow   |          5          |
+|   Eagle  |          47         |
+|    Fox   |         137         |
+|   Gator  |          74         |
+|    Hog   |         163         |
+|   Lamb   |         147         |
+|   Moose  |          15         |
+|   Mouse  |          7          |
+|  Panther |         136         |
+|  Peacock |         106         |
+|    Rat   |         305         |
+|   Robin  |          52         |
+|   Shrew  |          9          |
+|   Swan   |          21         |
+|   Wolve  |          36         |
+
+# Categorical features <a name="levels"></a>
+**Table 2:** Number (first row) and names of levels in each categorical feature.
+| site_id  | primaryspaceusage             | sub_primaryspaceusage                             | industry    | subindustry                           | timezone      |
+|----------|-------------------------------|---------------------------------------------------|-------------|---------------------------------------|---------------|
+| 19       | 17                            | 105                                               | 5           | 13                                    | 6             |
+| Panther  | Lodging/residential           | Residence Hall                                    | Education   | College/University                    | US/Eastern    |
+| Robin    | Education                     | Research                                          | Government  | Animal Control                        | Europe/London |
+| Fox      | Office                        | Office                                            | Hospitality | Public Assembly                       | US/Mountain   |
+| Rat      | Entertainment/public assembly | Classroom                                         | Healthcare  | City, County, State                   | US/Pacific    |
+| Bear     | Other                         | Stadium                                           |             | Social Services                       | US/Central    |
+| Lamb     | Retail                        | "Residence Hall                                   |             | Hotel                                 | Europe/Dublin |
+| Eagle    | Parking                       | Other                                             |             | Water & Wastewater Treatment Facility |               |
+| Moose    | Public services               | Retail                                            |             | Library                               |               |
+| Gator    | Warehouse/storage             | Parking Garage                                    |             | Primary/Secondary School              |               |
+| Bull     | Food sales and service        | College Classroom                                 |             | Other Government Buildings            |               |
+| Bobcat   | Religious worship             | College Laboratory                                |             | Hospital                              |               |
+| Crow     | Healthcare                    | Dormitory                                         |             | Laboratory                            |               |
+| Shrew    | Utility                       | Gymnasium                                         |             |                                       |               |
+| Swan     | Technology/science            | Library                                           |             |                                       |               |
+| Wolve    | Manufacturing/industrial      | Police Station                                    |             |                                       |               |
+| Hog      | Services                      | Museum                                            |             |                                       |               |
+| Peacock  |                               | Auditorium                                        |             |                                       |               |
+| Cockatoo |                               | Warehouse                                         |             |                                       |               |
+| Mouse    |                               | Fitness Center                                    |             |                                       |               |
+|          |                               | Restaurant                                        |             |                                       |               |
+|          |                               | Student Union                                     |             |                                       |               |
+|          |                               | Athletic Field                                    |             |                                       |               |
+|          |                               | Chapel                                            |             |                                       |               |
+|          |                               | Sports Stadium                                    |             |                                       |               |
+|          |                               | Health Services                                   |             |                                       |               |
+|          |                               | Theater                                           |             |                                       |               |
+|          |                               | Primary/Secondary Classroom                       |             |                                       |               |
+|          |                               | Swimming Pool                                     |             |                                       |               |
+|          |                               | Planetarium                                       |             |                                       |               |
+|          |                               | Central Plant                                     |             |                                       |               |
+|          |                               | Social/Meeting Hall                               |             |                                       |               |
+|          |                               | K-12 School                                       |             |                                       |               |
+|          |                               | Other - Recreation                                |             |                                       |               |
+|          |                               | Fire Station                                      |             |                                       |               |
+|          |                               | Other - Public Services                           |             |                                       |               |
+|          |                               | Other - Education                                 |             |                                       |               |
+|          |                               | Other - Lodging/Residential                       |             |                                       |               |
+|          |                               | Multifamily Housing                               |             |                                       |               |
+|          |                               | Hospital (General Medical & Surgical)             |             |                                       |               |
+|          |                               | Retail Store                                      |             |                                       |               |
+|          |                               | Non-Refrigerated Warehouse                        |             |                                       |               |
+|          |                               | Other - Entertainment/Public Assembly             |             |                                       |               |
+|          |                               | Parking                                           |             |                                       |               |
+|          |                               | Urgent Care Center/Clinic/Other Outpatient Office |             |                                       |               |
+|          |                               | Prison/Incarceration                              |             |                                       |               |
+|          |                               | Senior Care Community                             |             |                                       |               |
+|          |                               | Worship Facility                                  |             |                                       |               |
+|          |                               | Other/Specialty Hospital                          |             |                                       |               |
+|          |                               | Education                                         |             |                                       |               |
+|          |                               | Entertainment/public assembly                     |             |                                       |               |
+|          |                               | Technology/science                                |             |                                       |               |
+|          |                               | Lodging/residential                               |             |                                       |               |
+|          |                               | Public services                                   |             |                                       |               |
+|          |                               | Utility                                           |             |                                       |               |
+|          |                               | Animal Kennels                                    |             |                                       |               |
+|          |                               | Campsites                                         |             |                                       |               |
+|          |                               | Community Center                                  |             |                                       |               |
+|          |                               | Creamatorium                                      |             |                                       |               |
+|          |                               | Greenhouse                                        |             |                                       |               |
+|          |                               | Hotel                                             |             |                                       |               |
+|          |                               | Industrial                                        |             |                                       |               |
+|          |                               | Market                                            |             |                                       |               |
+|          |                               | Park                                              |             |                                       |               |
+|          |                               | Gynasium                                          |             |                                       |               |
+|          |                               | Recreation Center                                 |             |                                       |               |
+|          |                               | Sports Facility                                   |             |                                       |               |
+|          |                               | Recreation Center, Community Centers              |             |                                       |               |
+|          |                               | Community Center, Community Centers               |             |                                       |               |
+|          |                               | Fire Station, Fire Stations                       |             |                                       |               |
+|          |                               | Park, Community Centers                           |             |                                       |               |
+|          |                               | Office, Fire Stations                             |             |                                       |               |
+|          |                               | Performing Arts, Community Centers                |             |                                       |               |
+|          |                               | Conference Center                                 |             |                                       |               |
+|          |                               | garage                                            |             |                                       |               |
+|          |                               | office                                            |             |                                       |               |
+|          |                               | Academic                                          |             |                                       |               |
+|          |                               | Science Facility                                  |             |                                       |               |
+|          |                               | Student Center                                    |             |                                       |               |
+|          |                               | Residence Hall/Dormitory                          |             |                                       |               |
+|          |                               | Data Centre                                       |             |                                       |               |
+|          |                               | School                                            |             |                                       |               |
+|          |                               | Hospital                                          |             |                                       |               |
+|          |                               | Parking: Enclosed Garage                          |             |                                       |               |
+|          |                               | Animal Shelter                                    |             |                                       |               |
+|          |                               | Bar/Tavern                                        |             |                                       |               |
+|          |                               | Maintenance Repair Shop                           |             |                                       |               |
+|          |                               | Parking: Open Air Ramp                            |             |                                       |               |
+|          |                               | Ice Arena                                         |             |                                       |               |
+|          |                               | Lab Building                                      |             |                                       |               |
+|          |                               | Warehouse (Conditioned)                           |             |                                       |               |
+|          |                               | Manufacturing Facility                            |             |                                       |               |
+|          |                               | Warehouse (Unconditioned)                         |             |                                       |               |
+|          |                               | Sports Arena                                      |             |                                       |               |
+|          |                               | Support                                           |             |                                       |               |
+|          |                               | Patient Care                                      |             |                                       |               |
+|          |                               | Dining                                            |             |                                       |               |
+|          |                               | Public Service                                    |             |                                       |               |
+|          |                               | Athletic                                          |             |                                       |               |
+|          |                               | Housing                                           |             |                                       |               |
+|          |                               | Data Center                                       |             |                                       |               |
+|          |                               | Religious building                                |             |                                       |               |
+|          |                               | Services Plant                                    |             |                                       |               |
+|          |                               | Ice arena                                         |             |                                       |               |
+|          |                               | Laboratory                                        |             |                                       |               |
+
+# Missing values <a name="missings"></a>
+**Table 3:** percentage of missing values in each feature.
+| Feature               | % of missing values |
+|-----------------------|---------------------|
+| building_id           | 0.00                |
+| site_id               | 0.00                |
+| primaryspaceusage     | 1.28                |
+| sqft                  | 0.00                |
+| lat                   | 0.00                |
+| lng                   | 0.00                |
+| electricity           | 3.55                |
+| hotwater              | 88.69               |
+| chilledwater          | 66.08               |
+| steam                 | 77.38               |
+| water                 | 91.08               |
+| irrigation            | 97.74               |
+| solar                 | 99.69               |
+| gas                   | 89.18               |
+| yearbuilt             | 50.06               |
+| numberoffloors        | 73.04               |
+| sub_primaryspaceusage | 1.28                |
+| date_opened           | 98.72               |
+| energystarscore       | 90.04               |
+| eui                   | 81.72               |
+| heatingtype           | 86.86               |
+| industry              | 64.61               |
+| leed_level            | 91.69               |
+| occupants             | 85.94               |
+| rating                | 88.75               |
+| site_eui              | 90.04               |
+| source_eui            | 90.04               |
+| sqm                   | 73.29               |
+| subindustry           | 64.61               |
+| timezone              | 0.00                |
