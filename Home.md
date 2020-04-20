@@ -3,7 +3,7 @@ Welcome to the building-data-genome-project-2 wiki!
 * [[Unique building ID | Unique building ID]]
 * [[Mapping to Kaggle competition dataset | BDG-Kaggle mapping]]
 * Buildings metadata
-	- [[Data collection | Building data collection]] **
+	- [[Data collection | Building data collection]]**
 	- [[Features | Metadata features]]
 	- [[Description | Metadata description]]
 * Weather data
@@ -11,7 +11,7 @@ Welcome to the building-data-genome-project-2 wiki!
 	- [[Features | Weather features]]
 	- [[Description | Weather Description]]
 * Meter readings
-	- [[Raw | Raw meters data]] *
-	- [[Processed | Processed meters data]] *
-	- [[Description | Meters data description]] *
-        - [[Data Screening | Meters data secreeninig]]
+ 	- [[Raw | Raw meters data]]*
+ 	- [[Processed | Processed meters data]]*
+ 	- [[Description | Meters data description]]*
+ 	- [[Data Screeninig | Meters data screening]]*
