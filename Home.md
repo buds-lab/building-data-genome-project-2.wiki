@@ -11,7 +11,7 @@ Welcome to the building-data-genome-project-2 wiki!
 	- [[Features | Weather features]]
 	- [[Description | Weather Description]]
 * Meter readings
- 	- [[Raw | Raw meters data]]*
- 	- [[Processed | Processed meters data]]*
+ 	- [[Data collection | Meters data collection]]**
+ 	- [[Features | Meters data features]]*
  	- [[Description | Meters data description]]*
  	- [[Data Screeninig | Meters data screening]]*
