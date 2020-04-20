@@ -45,7 +45,7 @@ Monthly, hourly and daily (weekday) behaviour plots are shown in the following s
 <b>Figure 8:</b> Daily (weekday) behaviour (median).
 
 ### By meter
-![meters type](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/meters_weekday_meterype.png)<br><br>
+![meters type](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/meters_weekday_metertype.png)<br><br>
 <b>Figure 9:</b> Daily (weekday) behaviour by meter.
 
 ### By primary space usage
