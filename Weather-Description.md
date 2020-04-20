@@ -1,4 +1,4 @@
-_Weather_ dataset contains [10 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Weather-features) describing the weather for each site durin the years 2016-2017. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/02_EDA-weather.ipynb).
+_Weather_ dataset contains [10 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Weather-features) describing the weather for each site [(19 in total)](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping) during the years 2016-2017. All sites are located in northern hemisphere. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/02_EDA-weather.ipynb).
 
 - [Distribution plot](#distplot)
 - [Correlation plot](#corr)
@@ -16,7 +16,7 @@ _Weather_ dataset contains [10 features](https://github.com/buds-lab/building-da
 <b>Figure 2:</b> correlation plot of weather continuous features.
 
 # Temporal analysis <a name="temp"></a>
-
+Monthly and hourly behaviour plots for each feature are shown in _Figure 3_ and _Figure 4_. This are the medians of the two years data and all sites.
 ## Monthly behaviour <a name="monthly"></a>
 ![monthly](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/weather_month.png)<br>
 <b>Figure 3:</b> monthly behaviour of weather features (median).
