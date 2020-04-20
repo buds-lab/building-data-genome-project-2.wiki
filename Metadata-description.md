@@ -1,4 +1,4 @@
-_Metadata_ dataset contains [30 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Metadata-features) describing each building. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/01_EDA-metadata.ipynb).
+_Metadata_ dataset contains [30 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Metadata-features) describing [1636 buildings](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping). Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/01_EDA-metadata.ipynb).
 
 - [Distribution plot](#distplot)
 - [Buildings per site](#bdg_site)
