@@ -1,4 +1,4 @@
-_Weather_ dataset contains [10 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Weather-features) describing the weather for each site [(19 in total)](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping) during the years 2016-2017. All sites are located in northern hemisphere. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/02_EDA-weather.ipynb).
+[_Weather_](https://github.com/buds-lab/building-data-genome-project-2/tree/master/data/weather) dataset contains [10 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Weather-features) describing the weather for each site [(19 in total)](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping) during the years 2016-2017. All sites are located in northern hemisphere. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/02_EDA-weather.ipynb).
 
 - [Distribution plot](#distplot)
 - [Correlation plot](#corr)
