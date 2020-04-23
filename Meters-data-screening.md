@@ -1,11 +1,26 @@
+(incomplete section)
+
 # Normalized consumption
-_Normalized consumption_ is the daily energy consumption per area unit (square feet) of the building. For the plot in _Figure 1_ is used the raw meter data, without processing outliers or missing values. Buildings (y axis) are ordered by normalized consumption.<br>
+_Normalized consumption_ is the daily energy consumption (KWh) per area unit (square feet) of the building. You can replicate the plot shown in _Figure 1_ following [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/07_Normalized-consumption.ipynb).
+
+>**Input data:** raw meter data was used, without processing outliers or missing values.<br>
+>1. Calculate daily sum of energy consumption
+>2. Calculate daily normalized consumption: daily consumption by area unit of the building
+>3. Min-max scaler
+>4. Plot
 
 ![Normalized consumption](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/nornalizedConsumption_all.jpg)<br>
-**Figure 1:** normalized consumption for each kind of meter during the years 2016-2017. Buildings are sorted (bottom to top) from lowest to highest sum of normalized consumption.<br>
+**Figure 1:** normalized consumption for each kind of meter during the years 2016-2017, scaled by min-max. Buildings are sorted (bottom to top) from lowest to highest -scaled- daily normalized consumption.<br>
 
 # Data quaility
-This screening has the purpose to identify the quality of the data (missing values, outliers, zero readings) in a glance. Outliers in the raw meters dataset were detected using the [Seasonal Hybrid ESD (S-H-ESD)](https://github.com/twitter/AnomalyDetection) developed by [Twitter](https://blog.twitter.com/engineering/en_us/a/2015/introducing-practical-and-robust-anomaly-detection-in-a-time-series.html). This part was implemented in R language, the process can be found [here](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/04_Anomaly-detection.html). Buildings (y axis) are ordered by quantity og "good data".<br>
+This screening has the purpose to identify the quality of the data (missing values, outliers, zero readings) in a glance. You can replicate the plot shown in _Figure 2_ following [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/05_Data-quality.ipynb).<br>
+
+>**Input data:** raw meter data was used and processed before plotting.<br>
+>1. Detect atypical data. Outliers in the raw meters dataset were detected using the [Seasonal Hybrid ESD (S-H-ESD)](https://github.com/twitter/AnomalyDetection) developed by [Twitter](https://blog.twitter.com/engineering/en_us/a/2015/introducing-practical-and-robust-anomaly-detection-in-a-time-series.html). This part was implemented in R language, the process can be found [here](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/04_Anomaly-detection.html).<br>
+**Note:** detecting outliers in all the meters datasets can take a couple of hours, go cook dinner while you wait. 
+>2. Label outliers, missing values, zero-values and "good data".
+>3. Plot
+
 ![dataQuality](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/dataQuality_all.jpg)<br>
 **Figure 2:** Data quality plot of each meter type. Sorted (bottom-to-top) according to increasing number of "good data".<br>
 
