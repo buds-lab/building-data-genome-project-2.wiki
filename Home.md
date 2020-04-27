@@ -15,3 +15,6 @@ Welcome to the building-data-genome-project-2 wiki!
  	- [[Features | Meters data features]]
  	- [[Description | Meters data description]]
  	- [[Data Screeninig | Meters data screening]]
+* Models
+	- [[Long-term prediction | Long-term prediction]]**
+	- [[Short-term prediction | Short-term prediction]]**
