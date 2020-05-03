@@ -1,7 +1,7 @@
-[_Metadata_](https://github.com/buds-lab/building-data-genome-project-2/tree/master/data/metadata) dataset contains [30 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Metadata-features) describing [1636 buildings](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping). Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/01_EDA-metadata.ipynb).
+[_Metadata_](https://github.com/buds-lab/building-data-genome-project-2/tree/master/data/metadata) dataset contains [30 features](https://github.com/buds-lab/building-data-genome-project-2/wiki/Metadata-features) describing [1636 buildings](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping) and 3053 meters. Code for this exploratory data analysis is available in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/01_EDA-metadata.ipynb).
 
 - [Distribution plot](#distplot)
-- [Buildings per site](#bdg_site)
+- [Buildings and meters per site](#bdg_site)
 - [Levels of categorical features](#levels)
 - [Missing values](#missings)
 
@@ -10,29 +10,30 @@
 ![metadata features](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/metadata_features.png)
 <b>Figure 1:</b> Distribution plot of selected features.
 
-# Buildings per site <a name="bdg_site"></a>
-**Table 1:** Number of buildings per site ID.
-|  Site ID | Number of buildings |
-|:--------:|:-------------------:|
-|   Bear   |          92         |
-|  Bobcat  |          36         |
-|   Bull   |         124         |
-| Cockatoo |         124         |
-|   Crow   |          5          |
-|   Eagle  |          47         |
-|    Fox   |         137         |
-|   Gator  |          74         |
-|    Hog   |         163         |
-|   Lamb   |         147         |
-|   Moose  |          15         |
-|   Mouse  |          7          |
-|  Panther |         136         |
-|  Peacock |         106         |
-|    Rat   |         305         |
-|   Robin  |          52         |
-|   Shrew  |          9          |
-|   Swan   |          21         |
-|   Wolve  |          36         |
+# Buildings an meters per site <a name="bdg_site"></a>
+**Table 1:** Number of buildings and meters per site ID.
+| Site     | Buildings | Meters |
+|----------|-----------|--------|
+| Panther  | 136       | 299    |
+| Robin    | 52        | 67     |
+| Fox      | 137       | 306    |
+| Rat      | 305       | 305    |
+| Bear     | 92        | 92     |
+| Lamb     | 147       | 265    |
+| Eagle    | 47        | 106    |
+| Moose    | 15        | 43     |
+| Gator    | 74        | 74     |
+| Bull     | 124       | 308    |
+| Bobcat   | 36        | 116    |
+| Crow     | 5         | 15     |
+| Wolve    | 36        | 66     |
+| Hog      | 163       | 336    |
+| Peacock  | 106       | 298    |
+| Cockatoo | 124       | 282    |
+| Shrew    | 9         | 13     |
+| Swan     | 21        | 55     |
+| Mouse    | 7         | 7      |
+
 
 # Categorical features <a name="levels"></a>
 **Table 2:** Number (first row) and names of levels in each categorical feature.
