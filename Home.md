@@ -13,7 +13,7 @@ The following documentation outlines the process of data collection and resultan
 	- [[Features | Weather features]]
 	- [[Description | Weather Description]]
 * Meter readings
- 	- [[Data collection | Meters data collection]]**
+ 	- [[Data collection | Building data collection]]
  	- [[Features | Meters data features]]
  	- [[Description | Meters data description]]
  	- [[Data Screeninig | Meters data screening]]
