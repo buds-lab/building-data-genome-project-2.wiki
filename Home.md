@@ -1,4 +1,6 @@
-Welcome to the building-data-genome-project-2 wiki!
+# The Building Data Genome 2.0 Documentation
+
+The following documentation outlines the process of data collection and resultant data set found in this repository
 
 * [[Unique building ID | Unique building ID]]
 * [[Mapping to Kaggle competition dataset | BDG-Kaggle mapping]]
