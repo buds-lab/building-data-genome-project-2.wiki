@@ -5,7 +5,7 @@ The following documentation outlines the process of data collection and resultan
 * [[Unique building ID | Unique building ID]]
 * [[Mapping to Kaggle competition dataset | BDG-Kaggle mapping]]
 * Buildings metadata
-	- [[Data collection | Building data collection]]**
+	- [[Data collection | Building data collection]]
 	- [[Features | Metadata features]]
 	- [[Description | Metadata description]]
 * Weather data
