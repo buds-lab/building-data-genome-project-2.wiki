@@ -16,7 +16,7 @@ The following documentation outlines the process of data collection and resultan
  	- [[Data collection | Building data collection]]
  	- [[Features & data-sets | Meters data features & data-sets]] *
  	- [[Description | Meters data description]]
- 	- [[Data Screeninig | Meters data screening]] *
+ 	- [[Data Screeninig | Meters data screening]]
 * Models
 	- [[Long-term prediction | Models long-term]]**
 	- [[Short-term prediction | Models short-term]]**
