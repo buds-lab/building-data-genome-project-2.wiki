@@ -18,5 +18,5 @@ The following documentation outlines the process of data collection and resultan
  	- [[Description | Meters data description]]
  	- [[Data Screeninig | Meters data screening]]
 * Models
-	- [[Long-term prediction | Long term prediction]] *
-	- [[Short-term prediction | Short term prediction]] *
+	- [[Long-term prediction | Long term prediction]]
+	- [[Short-term prediction | Short term prediction]]
