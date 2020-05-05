@@ -1,10 +1,12 @@
-A simple long term predictive [LightGBM](https://github.com/microsoft/LightGBM) model can be found in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/11_Models.ipynb).
+A simple long term predictive [LightGBM](https://github.com/microsoft/LightGBM) model can be found in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/11_Models.ipynb). The model was trained with one year data (2016) in order to predict the following year (2017).
+
+![longterm-split](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/split_longterm.png)
 
 * [Features](#features)
 * [Parameters](#parameters)
 * [Results](#results)
 
-# Feature s<a name="features"></a>
+# Features <a name="features"></a>
 Based on the [exploratory data analysis](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/03_EDA-meter-reading.ipynb) a simple feature engineering was performed. Based on EDA of meter readings:
 
 * Healthcare and Utility usages shows the highest meter reading values
@@ -64,7 +66,7 @@ The following features were created:
 * Meter reading / target
 
 # Parameters <a name="parameters"></a>
-Parameters for this model were not tuned, but were manually modified to perform better than default.
+Parameters for this model were not tuned, but were manually modified to perform better than default. 
 
 * "objective": "regression"
 * "metric": "rmse"
@@ -74,3 +76,24 @@ Parameters for this model were not tuned, but were manually modified to perform 
 * "num_leaves": 2197 (default 31)
 
 # Results <a name="results"></a>
+Performance, as expected, was poor for this model. It can be used as baseline for more complex models.
+
+![longterm-plot](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm1.png)<br>
+**Figure 1:** `meter_reading` real values and predicted with long-term model v. `timestamp`.<br>
+<br>
+![longterm-plot](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm2.png)<br>
+**Figure 2:** `meter_reading` predicted with long-term model v. real values.<br>
+<br>
+| meter/metric |    RMSE    |  RMSLE |  CVRMSE  |     MBE    |     R2     |
+|:------------:|:----------:|:------:|:--------:|:----------:|:----------:|
+|      all     |  3831.5138 | 2.2959 | 623.4149 |   9.9189   |   -0.5065  |
+|  electricity |  1607.4724 | 1.9544 | 997.5771 |  -52.7746  |  -13.1902  |
+|     water    |  1227.8192 |  3.188 |  509.327 |  -82.7717  |   -1.4441  |
+| chilledwater |  563.4288  | 2.3675 | 237.6128 |   -2.6498  |   -0.2039  |
+|   hotwater   |  3255.7233 |  2.559 | 610.3832 |   4.0767   |   -0.8874  |
+|      gas     | 10667.4185 | 3.7372 | 377.3135 |   53.8938  |   -0.4263  |
+|     steam    |  8013.8676 | 2.2772 | 298.3749 |   19.2619  |   -0.5195  |
+|     solar    |  7031.8424 | 6.7638 | 9612.585 | -6242.3433 | -3676.7119 |
+|  irrigation  |  1033.255  | 5.0032 | 382.8758 |  -124.0188 |   -1.1494  |
+
+**Table 1:** metrics for the long-term model, calculated for all meters alltogether and for each one.
