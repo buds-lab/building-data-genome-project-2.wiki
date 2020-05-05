@@ -78,22 +78,22 @@ Parameters for this model were not tuned, but were manually modified to perform 
 # Results <a name="results"></a>
 Performance, as expected, was poor for this model. It can be used as baseline for more complex models.
 
-![longterm-plot](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm1.png)<br>
+![longterm-plot1](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm1.png)<br>
 **Figure 1:** `meter_reading` real values and predicted with long-term model v. `timestamp`.<br>
 <br>
-![longterm-plot](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm2.png)<br>
+![longterm-plot2](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm2.png)<br>
 **Figure 2:** `meter_reading` predicted with long-term model v. real values.<br>
 <br>
-| meter/metric |    RMSE    |  RMSLE |  CVRMSE  |     MBE    |     R2     |
-|:------------:|:----------:|:------:|:--------:|:----------:|:----------:|
-|      all     |  3831.5138 | 2.2959 | 623.4149 |   9.9189   |   -0.5065  |
-|  electricity |  1607.4724 | 1.9544 | 997.5771 |  -52.7746  |  -13.1902  |
-|     water    |  1227.8192 |  3.188 |  509.327 |  -82.7717  |   -1.4441  |
-| chilledwater |  563.4288  | 2.3675 | 237.6128 |   -2.6498  |   -0.2039  |
-|   hotwater   |  3255.7233 |  2.559 | 610.3832 |   4.0767   |   -0.8874  |
-|      gas     | 10667.4185 | 3.7372 | 377.3135 |   53.8938  |   -0.4263  |
-|     steam    |  8013.8676 | 2.2772 | 298.3749 |   19.2619  |   -0.5195  |
-|     solar    |  7031.8424 | 6.7638 | 9612.585 | -6242.3433 | -3676.7119 |
-|  irrigation  |  1033.255  | 5.0032 | 382.8758 |  -124.0188 |   -1.1494  |
+| meter/metric | RMSE      | RMSLE  | CVRMSE    | MBE        | R2        |
+|--------------|-----------|--------|-----------|------------|-----------|
+| all          | 3973.1273 | 3.9732 | 784.6818  | -239.0092  | -0.1916   |
+| electricity  | 1586.6895 | 3.9438 | 1020.5691 | -993.3422  | -17.64    |
+| water        | 1601.3708 | 5.3568 | 1105.8349 | -1073.7617 | -16.2551  |
+| chilledwater | 6538.3303 | 3.5299 | 968.2689  | -152.569   | -0.0244   |
+| hotwater     | 2673.591  | 4.332  | 656.2291  | -317.8803  | -0.2952   |
+| gas          | 6486.7614 | 5.3152 | 380.5833  | -0.7305    | 0.0171    |
+| steam        | 6032.6299 | 3.0625 | 380.4094  | -14.9194   | -0.3608   |
+| solar        | 1668.19   | 6.1226 | 5199.5686 | -5195.5277 | -641.3858 |
+| irrigation   | 1657.8213 | 6.6368 | 1020.9721 | -946.6227  | -6.1193   |
 
 **Table 1:** metrics for the long-term model, calculated for all meters alltogether and for each one.
