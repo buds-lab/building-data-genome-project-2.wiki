@@ -1,1 +1,1 @@
-The anonymyzed unique identifier used in this dataset follows the structure: _Animal name (unique per site) + Simplified Usage + Human-like name (unique per building)_. **E.g:** Raven_education_Nina.<br>
+The anonymyzed unique identifier used in this dataset follows the structure: _Animal name (unique per site) + [[Simplified Usage | Simplified PSU]] + Human-like name (unique per building)_. **E.g:** Raven_education_Nina.<br>
