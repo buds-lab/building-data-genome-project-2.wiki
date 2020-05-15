@@ -11,11 +11,11 @@ Each data set contains the <code>timestamp</code> in the format YYYY-MM-DD hh:mm
 As the name says, these are the raw data sets, the original data for each meter. All energy meters are in kWh and all volume meters in litres.
 
 # Cleaned <a name="clean"></a>
-This folder contains all cleaned meters data sets. Following data was replaced with `NaN`:
+This folder contains all cleaned meters data sets. The following data was replaced with `NaN`:
 
-- [Outliers](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/05_Anomaly-detection.ipynb)
-- Zero readings longer than 24 continuous hours
-- Zero readings in electricity
+- [Outliers](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/05_Anomaly-detection.ipynb), detected with [Seasonal Hybrid ESD (S-H-ESD)](https://github.com/twitter/AnomalyDetection)
+- Zero readings longer than 24 continuous hours: is assumed here that continous zero-readings that long are consequence of a problem in the meter OR that the system is down because of the season.
+- Zero readings in electricity: electricity meter reading shouldn't be absolute zero.
 
 In [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/10_Cleaned-dataset.ipynb) can be found the process to create them.
 
