@@ -5,7 +5,7 @@ _Normalized consumption_ is the daily energy consumption (KWh) per area unit (sq
 >1. Calculate daily sum of energy consumption
 >2. Calculate daily normalized consumption: daily consumption by area unit of the building
 >3. Min-max scaler
->4. Plot faily normalized consumption on heatmap
+>4. Plot daily normalized consumption on heatmap
 
 ![Normalized consumption](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/normalizedConsumption_all.jpg)<br>
 **Figure 1:** normalized consumption for each kind of meter during the years 2016-2017, scaled by min-max. Buildings are sorted (bottom to top) from lowest to highest -scaled- daily normalized consumption.<br>
