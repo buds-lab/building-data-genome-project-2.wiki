@@ -7,8 +7,8 @@ The following documentation outlines the process of data collection and resultan
 * [[Mapping to Kaggle competition dataset | BDG-Kaggle mapping]]
 * Buildings metadata
    - [[Data collection | Building data collection]]
-   - [[Features | Metadata features]] *
-   - [[Description | Metadata description]] *
+   - [[Features | Metadata features]]
+   - [[Description | Metadata description]]
 * Weather data
    - [[Data collection | Weather data collection]]
    - [[Features | Weather features]]
