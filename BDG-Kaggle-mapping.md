@@ -1,4 +1,4 @@
-In this page can be found tha mapping between the site/building name and the number used in the Kaggle Competition [ASHRAE - Great Energy Predictor III](https://www.kaggle.com/c/ashrae-energy-prediction). Note that **not all sites and buildings** were used for the competition, those are left blank and are listed last.
+In this page can be found tha mapping between the site/building name and the number used in the Kaggle Competition [ASHRAE - Great Energy Predictor III](https://www.kaggle.com/c/ashrae-energy-prediction). Note that **not all sites and buildings** were used for the competition, those are left blank and are listed last. For the competition, only `{0: electricity, 1: chilledwater, 2: steam, 3: hotwater}` meters were used.
 
 # Sites
 
