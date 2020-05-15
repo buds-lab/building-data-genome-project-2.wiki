@@ -1,5 +1,5 @@
 # Normalized consumption
-_Normalized consumption_ is the daily energy consumption (KWh) per area unit (square feet) of the building. You can replicate the plot shown in _Figure 1_ following [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/04_Normalized-consumption.ipynb).
+_Normalized consumption_ is the daily energy consumption (KWh) per area unit (square meters) of the building. You can replicate the plot shown in _Figure 1_ following [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/04_Normalized-consumption.ipynb).
 
 >**Input data:** raw meter data was used, without processing outliers or missing values.<br>
 >1. Calculate daily sum of energy consumption
