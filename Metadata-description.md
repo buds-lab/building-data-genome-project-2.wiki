@@ -20,7 +20,7 @@
 | Rat      | 305       | 305    |
 | Bear     | 92        | 92     |
 | Lamb     | 147       | 265    |
-| Eagle    | 47        | 106    |
+| Eagle    | 106       | 298    |
 | Moose    | 15        | 43     |
 | Gator    | 74        | 74     |
 | Bull     | 124       | 308    |
@@ -28,7 +28,7 @@
 | Crow     | 5         | 15     |
 | Wolve    | 36        | 66     |
 | Hog      | 163       | 336    |
-| Peacock  | 106       | 298    |
+| Peacock  | 47        | 106    |
 | Cockatoo | 124       | 282    |
 | Shrew    | 9         | 13     |
 | Swan     | 21        | 55     |
@@ -151,10 +151,14 @@
 |-----------------------|---------------------|
 | building_id           | 0.00                |
 | site_id               | 0.00                |
+| building_id_kaggle    | 11.43               |
+| site_id_kaggle        | 2.26                |
 | primaryspaceusage     | 1.28                |
-| sqft                  | 0.00                |
-| lat                   | 0.00                |
-| lng                   | 0.00                |
+| sub_primaryspaceusage | 1.28                |
+| sqm                   | 0.00                |
+| lat                   | 14.49               |
+| lng                   | 14.49               |
+| timezone              | 0.00                |
 | electricity           | 3.55                |
 | hotwater              | 88.69               |
 | chilledwater          | 66.08               |
@@ -163,19 +167,16 @@
 | irrigation            | 97.74               |
 | solar                 | 99.69               |
 | gas                   | 89.18               |
+| industry              | 64.61               |
+| subindustry           | 64.61               |
+| heatingtype           | 86.86               |
 | yearbuilt             | 50.06               |
-| numberoffloors        | 73.04               |
-| sub_primaryspaceusage | 1.28                |
 | date_opened           | 98.72               |
+| numberoffloors        | 73.04               |
+| occupants             | 85.94               |
 | energystarscore       | 90.04               |
 | eui                   | 81.72               |
-| heatingtype           | 86.86               |
-| industry              | 64.61               |
-| leed_level            | 91.69               |
-| occupants             | 85.94               |
-| rating                | 88.75               |
 | site_eui              | 90.04               |
 | source_eui            | 90.04               |
-| sqm                   | 73.29               |
-| subindustry           | 64.61               |
-| timezone              | 0.00                |
+| leed_level            | 91.69               |
+| rating                | 88.75               |
