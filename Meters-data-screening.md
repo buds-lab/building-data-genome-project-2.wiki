@@ -25,7 +25,7 @@ This screening has the purpose to identify the quality of the data (missing valu
 # Weather sensitivity
 Weahter senstivity is the correlation ([Spearman's Rank Coefficient](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) was used here) between the energy consumption (KWh) and the outside air temperature (ªC). A positive correlation implies high energy consumption when the outside temperature rise (i.e., cooling energy). Oposite to this, a negative correlation is energy used in heating. Buildings (_y_ axis) are ordered from negative to positive correlation sum. You can replicate the plot shown in _Figure 3_ following [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/07_Weather-sensitivity.ipynb).<br>
 
->**Input data:** cleaned meter data was used (outliers and 24 hours zero readings removed).<br>
+>**Input data:** raw meter data was used and processed before plotting (outliers and 24 hours zero readings removed).<br>
 >1.  Add to meter dataset, site ID (metadata dataset) and outside air temperature (weather dataset) columns.
 >2. Calculate [_Spearman's rank correlation coefficient_](https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient) between the meter reading and the outside air temperature, for each month-building
 >3. Plot correlation coefficient on heatmap
