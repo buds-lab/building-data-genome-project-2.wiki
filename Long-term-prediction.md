@@ -9,17 +9,11 @@ A simple long term predictive [LightGBM](https://github.com/microsoft/LightGBM) 
 # Features <a name="features"></a>
 Based on the [exploratory data analysis](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/03_EDA-meter-reading.ipynb) a simple feature engineering was performed. Based on EDA of meter readings:
 
-* Healthcare and Utility usages shows the highest meter reading values
-* Steam meter shows the highest meter reading values
-* Monthly behaviour (meter-reading median):
-   * Utility usage peaks in April-March
-   * Chilledwater meter shows higher values in warm season
-   * Steam meter shows lower values in April-October
-* Hourly behaviour (meter-reading median):
-   * Higher values from 6 hs to 19 hs
-   * Utility usage shows oposite tendency
-   * Steam meter pikes from 5 hs to 8 hs
-* Weekday behaviour: lowers during weekends
+*   _Healthcare_, _Food sales and services_ and _Utility_ usages shows the highest meter reading values.
+*   _Hotwater_ meter shows the highest meter reading values.
+*   Monthly behaviour (meter-reading median) shows higher readings in warm season.
+*   Hourly behaviour (meter-reading median) shows gihger values from 6 to 19 hs.
+*   Weekday behaviour: lowers during weekends.
 
 In the following section can be found the features selected, transformed and created.
 
@@ -43,7 +37,7 @@ the following features were selected from each data set:
 
 ## Transformation
 The following features were transformed:
-* `primaryspaceusage` categories (16) were reduced to _healthcare_, _utility_ and _other_
+* `primaryspaceusage` categories (16) were reduced to _healthcare_, _food sales and services_, _utility_ and _other_
 * `meter` categories (8) were preserved
 
 ## Creation
@@ -59,7 +53,7 @@ The following features were created:
 * Month
 * Hour
 * Day of the week
-* Usage (3 levels: healthcare, utility, other)
+* Usage (4 levels: healthcare, food, utility, other)
 * Building size (sqft)
 * Air temperature
 * Meter (8 levels)
