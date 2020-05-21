@@ -78,16 +78,16 @@ Performance, as expected, was poor for this model. It can be used as baseline fo
 ![longterm-plot2](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_longterm2.png)<br>
 **Figure 2:** `meter_reading` predicted with long-term model v. real values.<br>
 <br>
-| meter/metric | RMSE      | RMSLE  | CVRMSE    | MBE        | R2        |
-|--------------|-----------|--------|-----------|------------|-----------|
-| all          | 3973.1273 | 3.9732 | 784.6818  | -239.0092  | -0.1916   |
-| electricity  | 1586.6895 | 3.9438 | 1020.5691 | -993.3422  | -17.64    |
-| water        | 1601.3708 | 5.3568 | 1105.8349 | -1073.7617 | -16.2551  |
-| chilledwater | 6538.3303 | 3.5299 | 968.2689  | -152.569   | -0.0244   |
-| hotwater     | 2673.591  | 4.332  | 656.2291  | -317.8803  | -0.2952   |
-| gas          | 6486.7614 | 5.3152 | 380.5833  | -0.7305    | 0.0171    |
-| steam        | 6032.6299 | 3.0625 | 380.4094  | -14.9194   | -0.3608   |
-| solar        | 1668.19   | 6.1226 | 5199.5686 | -5195.5277 | -641.3858 |
-| irrigation   | 1657.8213 | 6.6368 | 1020.9721 | -946.6227  | -6.1193   |
+| meter/metric |        RMSE |  RMSLE |     CVRMSE |         MBE |         R2 |
+|-------------:|------------:|-------:|-----------:|------------:|-----------:|
+|          all |  65460.3931 |  4.737 |   528.2303 |    -16.5143 |     0.6596 |
+|  electricity |   4316.0369 | 4.8547 |  3146.8697 |  -3143.1904 |  -273.9723 |
+|        water |   4256.6092 | 5.8138 |   809.1156 |   -777.5586 |    -6.6085 |
+| chilledwater | 128476.8708 |  3.764 |   238.6157 |     11.0402 |     0.7367 |
+|     hotwater | 123300.5276 | 4.0173 |   205.3545 |     18.9012 |     0.3901 |
+|          gas |   4402.2077 | 6.0599 |   567.2307 |   -529.1096 |    -2.2159 |
+|        steam |  75462.4371 | 4.4823 | 14506.9834 |  -1271.1539 |  -2125.352 |
+|        solar |   4469.4467 | 6.9688 | 13152.5421 | -13150.5628 | -4213.7173 |
+|   irrigation |   4810.8152 | 7.3293 |   583.5642 |   -466.6651 |    -1.6844 |
 
 **Table 1:** metrics for the long-term model, calculated for all meters alltogether and for each one.
