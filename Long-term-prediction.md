@@ -24,7 +24,7 @@ the following features were selected from each data set:
    * Building ID* 
    * Site ID*
    * Primary space usage
-   * Building size (sqft)
+   * Building size (sqm)
 * **Weather data**
    * Timestamp*
    * Site ID*
@@ -54,7 +54,7 @@ The following features were created:
 * Hour
 * Day of the week
 * Usage (4 levels: healthcare, food, utility, other)
-* Building size (sqft)
+* Building size (sqm)
 * Air temperature
 * Meter (8 levels)
 * Meter reading / target
