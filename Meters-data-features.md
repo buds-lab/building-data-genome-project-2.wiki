@@ -8,7 +8,7 @@ Each data set contains the <code>timestamp</code> in the format YYYY-MM-DD hh:mm
 
 
 # Raw <a name="raw"></a>
-As the name says, these are the raw data sets, the original data for each meter. All energy meters are in kWh and all volume meters in litres.
+As the name says, these are the raw data sets, the original data for each meter. All energy meters are in **kWh** and all volume meters in **litres**.
 
 # Cleaned <a name="clean"></a>
 This folder contains all cleaned meters data sets. The following data was replaced with `NaN`:
@@ -19,6 +19,28 @@ This folder contains all cleaned meters data sets. The following data was replac
 
 In [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/10_Cleaned-dataset.ipynb) can be found the process to create them.
 
-# Kaggke <a name="kaggle"></a>
-This is the data set used as public leaderboard for the [Kaggle's ASHRAE great energy predicto III](https://www.kaggle.com/c/ashrae-energy-prediction). This is 2017 meter reading data of [buildings-meters selected](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping) for the competition.
+# Kaggle <a name="kaggle"></a>
+For the [Kaggle's ASHRAE great energy predictor III competition](https://www.kaggle.com/c/ashrae-energy-prediction) data for electricity, chilled water, hotwater and steam from [selected buildings](https://github.com/buds-lab/building-data-genome-project-2/wiki/BDG-Kaggle-mapping) were used. This energy data was not completely converted to kWh; in the following table can be found the Kaggle competition units and the conversion factors used to unify them.<br>
+The [`kaggle`](https://github.com/buds-lab/building-data-genome-project-2/tree/master/data/meters/kaggle) data set found in this repository is the data used as public leaderboard for the competition. This is 2017 meter reading data of buildings-meters selected for the competition.
+
+|   Site   | Kaggle Site ID |        chilledwater       |        electricity        |          hotwater         |        steam       |
+|:--------:|:---------:|:-------------------------:|:-------------------------:|:-------------------------:|:------------------:|
+| Panther  |     0     | 1 kWh = kBTU *   0.293071 | 1 kWh = kBTU *   0.293071 | -                         | -                  |
+| Robin    |     1     | -                         | kWh                       | -                         | -                  |
+| Fox      |     2     | 1 kWh = tons * 3.51685    | kWh                       | 1 kWh = mmBTU * 293.071   | -                  |
+| Rat      |     3     | -                         | kWh                       | -                         | -                  |
+| Bear     |     4     | -                         | kWh                       | -                         | -                  |
+| Lamb     |     5     | -                         | kWh                       | -                         | -                  |
+| Peacock  |     6     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Moose    |     7     | 1 kWh = KJ * 0.000277778  | 1 kWh = KJ * 0.000277778  | -                         | -                  |
+| Gator    |     8     | -                         | kWh                       | -                         | -                  |
+| Bull     |     9     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Bobcat   |     10    | 1 kWh = kBTU *   0.293071 | kWh                       | 1 kWh = kBTU *   0.293071 | -                  |
+| Crow     |     11    | KWh                       | kWh                       | -                         | -                  |
+| Wolf     |     12    | -                         | kWh                       | -                         | -                  |
+| Hog      |     13    | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Eagle    |     14    | 1 kWh = mmBTU * 293.071   | kWh                       | 1 kWh = mmBTU * 293.071   | 1 kWh = lbs* 0.305 |
+| Cockatoo |     15    | 1 kWh = tons * 3.51685    | kWh                       | 1 kWh = tons * 3.51685    | 1 kWh = lbs* 0.305 |
+
+
 
