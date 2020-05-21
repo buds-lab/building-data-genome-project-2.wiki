@@ -4,7 +4,8 @@
 * `site_id_kaggle`: site ID used for the [Kaggle competition](https://www.kaggle.com/c/ashrae-energy-prediction) (numeric).
 * `primaryspaceusage`: Primary space usage of all buildings is mapped using the [energystar scheme building description types](https://www.energystar.gov/buildings/facility-owners-and-managers/existing-buildings/use-portfolio-manager/identify-your-property-type). 
 * `sub_primaryspaceusage`: [energystar scheme building description types](https://www.energystar.gov/buildings/facility-owners-and-managers/existing-buildings/use-portfolio-manager/identify-your-property-type) subcategory.
-* `sqm`: Floor area of building in square meters (m2). 
+* `sqm`: Floor area of building in square meters (m2).
+* `sqft`: Floor area of building in square feets (sqft). 
 * `lat`: Latitude of building location to city level.
 * `lng`: Longitude of building location to city level.
 * `timezone`: site's timezone.
