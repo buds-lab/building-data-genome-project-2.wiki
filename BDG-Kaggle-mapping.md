@@ -1,6 +1,10 @@
 In this page can be found tha mapping between the site/building name and the number used in the Kaggle Competition [ASHRAE - Great Energy Predictor III](https://www.kaggle.com/c/ashrae-energy-prediction). Note that **not all sites and buildings** were used for the competition, those are left blank and are listed last. For the competition, only `{0: electricity, 1: chilledwater, 2: steam, 3: hotwater}` meters were used.
 
-# Sites
+- [Sites](#sites)
+- [Buildings](#bdg)
+- [Units](#units)
+
+# Sites<a name="sites"></a>
 
 |  site_id | site_id_kaggle |
 |:--------:|:--------------:|
@@ -24,7 +28,7 @@ In this page can be found tha mapping between the site/building name and the num
 |   Swan   |                |
 |   Mouse  |                |
 
-# Buildings
+# Buildings<a name="bdg"></a>
 
 |          building_id          | building_id_kaggle |
 |:-----------------------------:|:------------------:|
@@ -1664,3 +1668,25 @@ In this page can be found tha mapping between the site/building name and the num
 |       Mouse_health_Buddy      |                    |
 |     Mouse_lodging_Vicente     |                    |
 |     Mouse_science_Micheal     |                    |
+
+# Units<a name="units"></a>
+For the [Kaggle's ASHRAE great energy predictor III competition](https://www.kaggle.com/c/ashrae-energy-prediction) data for electricity, chilled water, hotwater and steam from selected buildings were used. This energy data was not completely converted to kWh; in the following table can be found the Kaggle competition units and the conversion factors used to unify them for the [Building Data Genome Project 2.0 raw data](https://github.com/buds-lab/building-data-genome-project-2/tree/master/data/meters/raw).
+
+|   Site   | Kaggle Site ID |        chilledwater       |        electricity        |          hotwater         |        steam       |
+|:--------:|:---------:|:-------------------------:|:-------------------------:|:-------------------------:|:------------------:|
+| Panther  |     0     | 1 kWh = kBTU *   0.293071 | 1 kWh = kBTU *   0.293071 | -                         | -                  |
+| Robin    |     1     | -                         | kWh                       | -                         | -                  |
+| Fox      |     2     | 1 kWh = tons * 3.51685    | kWh                       | 1 kWh = mmBTU * 293.071   | -                  |
+| Rat      |     3     | -                         | kWh                       | -                         | -                  |
+| Bear     |     4     | -                         | kWh                       | -                         | -                  |
+| Lamb     |     5     | -                         | kWh                       | -                         | -                  |
+| Peacock  |     6     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Moose    |     7     | 1 kWh = KJ * 0.000277778  | 1 kWh = KJ * 0.000277778  | -                         | -                  |
+| Gator    |     8     | -                         | kWh                       | -                         | -                  |
+| Bull     |     9     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Bobcat   |     10    | 1 kWh = kBTU *   0.293071 | kWh                       | 1 kWh = kBTU *   0.293071 | -                  |
+| Crow     |     11    | KWh                       | kWh                       | -                         | -                  |
+| Wolf     |     12    | -                         | kWh                       | -                         | -                  |
+| Hog      |     13    | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Eagle    |     14    | 1 kWh = mmBTU * 293.071   | kWh                       | 1 kWh = mmBTU * 293.071   | 1 kWh = lbs* 0.305 |
+| Cockatoo |     15    | 1 kWh = tons * 3.51685    | kWh                       | 1 kWh = tons * 3.51685    | 1 kWh = lbs* 0.305 |
