@@ -31,16 +31,16 @@ The [`kaggle`](https://github.com/buds-lab/building-data-genome-project-2/tree/m
 | Rat      |     3     | -                         | kWh                       | -                         | -                  |
 | Bear     |     4     | -                         | kWh                       | -                         | -                  |
 | Lamb     |     5     | -                         | kWh                       | -                         | -                  |
-| Peacock  |     6     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Peacock  |     6     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 litre = lbs* 0.305 |
 | Moose    |     7     | 1 kWh = MJ * 0.277778  | 1 kWh = MJ * 0.277778  | -                         | -                  |
 | Gator    |     8     | -                         | kWh                       | -                         | -                  |
-| Bull     |     9     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
+| Bull     |     9     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 litre = lbs* 0.305 |
 | Bobcat   |     10    | 1 kWh = kBTU *   0.293071 | kWh                       | 1 kWh = kBTU *   0.293071 | -                  |
 | Crow     |     11    | KWh                       | kWh                       | -                         | -                  |
 | Wolf     |     12    | -                         | kWh                       | -                         | -                  |
-| Hog      |     13    | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
-| Eagle    |     14    | 1 kWh = mmBTU * 293.071   | kWh                       | 1 kWh = mmBTU * 293.071   | 1 kWh = lbs* 0.305 |
-| Cockatoo |     15    | 1 kWh = tons * 3.51685    | kWh                       | 1 kWh = tons * 3.51685    | 1 kWh = lbs* 0.305 |
+| Hog      |     13    | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 litre = lbs* 0.305 |
+| Eagle    |     14    | 1 kWh = mmBTU * 293.071   | kWh                       | 1 kWh = mmBTU * 293.071   | 1 litre = lbs* 0.305 |
+| Cockatoo |     15    | 1 kWh = tons * 3.51685    | kWh                       | 1 kWh = tons * 3.51685    | 1 litre = lbs* 0.305 |
 
 
 
