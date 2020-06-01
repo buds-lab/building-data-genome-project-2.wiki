@@ -43,7 +43,7 @@ the following features were selected from each data set:
 
 ## Transformation
 The following features were transformed:
-* `primaryspaceusage` categories (16) were reduced to _healthcare_, _utility_ and _other_
+* `primaryspaceusage` categories (16) were reduced to _food sales and services_, _healthcare_, _utility_ and _other_
 * `meter` categories (8) were preserved
 
 ## Creation
