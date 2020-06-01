@@ -83,17 +83,17 @@ Performance, as expected, was poor for this model. It can be used as baseline fo
 ![shortterm-winter-plot2](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_shortterm-winter2.png)<br>
 **Figure 2:** `meter_reading` predicted with short-term winter model v. real values.<br>
 <br>
-| meter/metric |        RMSE |   RMSLE |      CVRMSE |          MBE |           R2 |
-|-------------:|------------:|--------:|------------:|-------------:|-------------:|
-|          all |  68269.9321 |  3.3692 |    832.9655 |      -2.5731 |      -0.2983 |
-|  electricity |    628.6275 |  3.0522 |    448.8936 |    -291.5358 |      -6.1489 |
-|        water |   3685.3401 |  4.0565 |    433.9316 |     -30.8519 |        -0.59 |
-| chilledwater | 119100.8853 |  3.4483 |    492.0633 |       7.9118 |      -0.2947 |
-|     hotwater | 187342.7631 |  4.3129 |    262.9923 |      22.2684 |      -0.3038 |
-|          gas |   4052.7194 |   4.998 |    281.9594 |      37.1084 |      -0.2829 |
-|        steam |   16844.302 |  2.4842 |   1909.9134 |       -155.8 |     -69.1866 |
-|        solar | 486112.4057 | 10.6409 | 528346.6115 | -399422.5981 | -13988826.35 |
-|   irrigation | 144413.3699 |  9.4489 |  10630.1116 |   -9014.0786 |   -1677.4034 |
+| meter/metric |       RMSE |  RMSLE |    CVRMSE |        MBE |      R2 |
+|-------------:|-----------:|-------:|----------:|-----------:|--------:|
+|          all | 63793.3281 |  3.585 |  893.9526 |    -1.3002 |  -0.343 |
+|  electricity |   519.7323 | 2.9424 |  365.1851 |  -204.7482 | -3.3066 |
+|        water |  2870.6986 | 4.1811 |  370.3285 |    25.1321 | -0.0163 |
+| chilledwater | 102821.528 | 3.9423 |  545.8142 |    10.6727 | -0.2252 |
+|     hotwater | 186015.753 | 5.4836 |  334.6407 |    -8.7227 | -0.7154 |
+|          gas |  3242.0113 | 5.3402 |  385.3021 |    -6.2478 | -0.3415 |
+|        steam |   2473.409 | 2.5389 |  290.4014 |   -15.6519 | -0.5368 |
+|        solar |    809.158 | 5.5228 | 1504.3307 | -1199.6183 | -58.916 |
+|   irrigation |  1844.7737 | 5.7132 |  470.3007 |   -40.5796 | -0.1421 |
 
 **Table 1:** metrics for the short-term winter model, calculated for all meters alltogether and for each one.
 
@@ -104,16 +104,16 @@ Performance, as expected, was poor for this model. It can be used as baseline fo
 ![shortterm-summer-plot2](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/pred_shortterm-summer2.png)<br>
 **Figure 2:** `meter_reading` predicted with short-term summer model v. real values.<br>
 <br>
-| meter/metric |        RMSE |  RMSLE |     CVRMSE |         MBE |           R2 |
-|-------------:|------------:|-------:|-----------:|------------:|-------------:|
-|          all | 164364.4351 | 4.7604 |    988.885 |     -8.1802 |      -0.3541 |
-|  electricity |   4169.0895 | 4.8035 |  2838.8222 |  -2827.0699 |    -223.3112 |
-|        water |   4199.0434 |      6 |   892.2488 |   -856.0265 |     -16.4935 |
-| chilledwater |  368123.811 |  3.309 |   481.7645 |     10.9303 |      -0.4184 |
-|     hotwater |  74251.8465 | 5.2964 |   252.3798 |     10.0226 |       -0.445 |
-|          gas |   5580.3758 | 6.3289 |   747.7964 |   -589.2374 |      -4.2171 |
-|        steam |   4384.9488 |   5.09 |   1335.356 |  -1263.1466 |     -13.6251 |
-|        solar |   4270.3535 | 7.1873 | 68431.6139 | -68431.3637 | -257886.0775 |
-|   irrigation |   4525.4839 | 7.3874 |   564.1617 |   -436.2832 |      -1.5034 |
+| meter/metric |       RMSE |  RMSLE |     CVRMSE |        MBE |          R2 |
+|-------------:|-----------:|-------:|-----------:|-----------:|------------:|
+|          all | 160223.041 | 5.1053 |  1076.0289 |    -9.3812 |     -0.4323 |
+|  electricity |  3840.3759 | 4.8381 |  2602.8031 |  -2593.092 |   -187.2267 |
+|        water |  3852.6936 | 6.3158 |   999.4388 |  -957.9767 |     -14.316 |
+| chilledwater |  373663.17 | 3.5728 |   504.8544 |    10.4382 |     -0.5017 |
+|     hotwater | 56641.9717 | 6.4026 |   286.6051 |    12.3044 |     -0.1629 |
+|          gas |  4284.2112 | 6.7518 |    751.958 |  -627.9519 |     -2.9741 |
+|        steam |  4008.5469 | 5.5218 |  1399.8411 | -1331.0957 |    -13.0241 |
+|        solar |  3899.8942 | 7.4042 | 82942.7713 | -82941.967 | -251333.771 |
+|   irrigation | 26549.0901 | 8.3586 | 12386.1993 | -5364.6018 |   -342.9041 |
 
 **Table 1:** metrics for the short-term summer model, calculated for all meters alltogether and for each one.
