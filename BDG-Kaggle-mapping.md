@@ -1681,7 +1681,7 @@ For the [Kaggle's ASHRAE great energy predictor III competition](https://www.kag
 | Bear     |     4     | -                         | kWh                       | -                         | -                  |
 | Lamb     |     5     | -                         | kWh                       | -                         | -                  |
 | Peacock  |     6     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
-| Moose    |     7     | 1 kWh = KJ * 0.000277778  | 1 kWh = KJ * 0.000277778  | -                         | -                  |
+| Moose    |     7     | 1 kWh = MJ * 0.277778     | 1 kWh = MJ * 0.277778     | -                         | -                  |
 | Gator    |     8     | -                         | kWh                       | -                         | -                  |
 | Bull     |     9     | 1 kWh = tons * 3.51685    | kWh                       | -                         | 1 kWh = lbs* 0.305 |
 | Bobcat   |     10    | 1 kWh = kBTU *   0.293071 | kWh                       | 1 kWh = kBTU *   0.293071 | -                  |
