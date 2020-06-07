@@ -1,4 +1,4 @@
-A simple short term predictive [LightGBM](https://github.com/microsoft/LightGBM) model can be found in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/11_Models.ipynb). The model was trained with 30 days in order to predict the 3 days. This was performed fore winter and summer.
+A simple short term predictive [LightGBM](https://github.com/microsoft/LightGBM) model can be found in [this notebook](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/11_Models.ipynb). The model was trained with 30 days in order to predict 3 days. This was performed for winter and summer.
 
 ![shortterm-split](https://github.com/buds-lab/building-data-genome-project-2/blob/master/figures/split_shorterm.png)
 
@@ -9,17 +9,11 @@ A simple short term predictive [LightGBM](https://github.com/microsoft/LightGBM)
 # Features <a name="features"></a>
 Based on the [exploratory data analysis](https://github.com/buds-lab/building-data-genome-project-2/blob/master/notebooks/03_EDA-meter-reading.ipynb) a simple feature engineering was performed. Based on EDA of meter readings:
 
-* Healthcare and Utility usages shows the highest meter reading values
-* Steam meter shows the highest meter reading values
-* Monthly behaviour (meter-reading median):
-   * Utility usage peaks in April-March
-   * Chilledwater meter shows higher values in warm season
-   * Steam meter shows lower values in April-October
-* Hourly behaviour (meter-reading median):
-   * Higher values from 6 hs to 19 hs
-   * Utility usage shows oposite tendency
-   * Steam meter pikes from 5 hs to 8 hs
-* Weekday behaviour: lowers during weekends
+*   _Healthcare_, _Food sales and services_ and _Utility_ usages shows the highest meter reading values.
+*   _Hotwater_ meter shows the highest meter reading values.
+*   Monthly behaviour (meter-reading median) shows higher readings in warm season.
+*   Hourly behaviour (meter-reading median) shows higher values from 6 to 19 hs.
+*   Weekday behaviour: lowers during weekends.
 
 In the following section can be found the features selected, transformed and created.
 
@@ -57,7 +51,7 @@ The following features were created:
 * Building ID
 * Hour
 * Day of the week
-* Usage (3 levels: healthcare, utility, other)
+* Usage (4 levels: healthcare, food, utility, other)
 * Building size (sqm)
 * Air temperature
 * Meter (8 levels)
