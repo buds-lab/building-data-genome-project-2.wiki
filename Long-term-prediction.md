@@ -12,7 +12,7 @@ Based on the [exploratory data analysis](https://github.com/buds-lab/building-da
 *   _Healthcare_, _Food sales and services_ and _Utility_ usages shows the highest meter reading values.
 *   _Hotwater_ meter shows the highest meter reading values.
 *   Monthly behaviour (meter-reading median) shows higher readings in warm season.
-*   Hourly behaviour (meter-reading median) shows gihger values from 6 to 19 hs.
+*   Hourly behaviour (meter-reading median) shows higher values from 6 to 19 hs.
 *   Weekday behaviour: lowers during weekends.
 
 In the following section can be found the features selected, transformed and created.
