@@ -1,4 +1,4 @@
-# The Building Data Genome 2.0 Documentation
+# The Building Data Genome 2 Documentation
 
 The following documentation outlines the process of data collection and resultant data set found in this repository
 
